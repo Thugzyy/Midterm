@@ -1,0 +1,70 @@
+
+    *{
+        box-sizing: border-box;
+    }
+        div.container{
+            border: 3px solid red;
+        }
+        header{
+            border: 2px solid violet;
+            overflow: hidden;
+            width: auto;
+        }
+        div.main{
+            border: 2px solid rgb(247, 111, 0);
+            width: auto;
+            height: 200px;
+
+        }
+        div.projects{
+            border: 2px solid blue;
+            height: 350px;
+            
+            
+        }
+        div.projecta, div.projectb, div.projectc, div.projectd, div.projecte {
+            border: 3px dotted rgb(28, 226, 200);
+            width: 19.83%;
+            display: inline-block;
+            margin-top: 50px;
+        }
+        div.goals{
+            border: 2px solid rgb(0, 183, 255);
+            width: auto;
+            height: 150px;
+            overflow: hidden;
+        }
+        footer{
+            border: 2px solid rgb(0, 255, 76);
+            overflow: hidden;
+        }
+
+        img.logo{
+            width: auto;
+            height: 90px;
+        }
+        img{
+            width: 100%;
+        }
+        nav{
+            float: right;
+            text-align: center; 
+        }
+        li{
+            border: 1px solid black;
+            display: inline-block;
+            height: 35px;
+            width: 150px;
+            text-align: center;
+
+        }
+        ul.navigation{
+            list-style-type: none;
+        }
+        ul.socialmedia{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+
+        }
